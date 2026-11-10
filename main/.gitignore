@@ -1,0 +1,4 @@
+**/.env
+main/scores.json
+__pycache__/
+*.py[cod]

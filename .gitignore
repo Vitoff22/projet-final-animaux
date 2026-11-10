@@ -1,0 +1,19 @@
+# Configuration privee
+.env
+.env.*
+!.env.example
+
+# Donnees des joueurs et fichiers temporaires
+main/scores.json
+main/favorites.json
+main/bonus.json
+main/*.tmp
+main/scores-corrompus-*.json
+main/bonus-corrompu-*.json
+
+# Cache et environnement Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
